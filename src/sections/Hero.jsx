@@ -161,11 +161,11 @@ export const Hero = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 1, delay: 1.2 }}
-              className="flex items-center gap-6"
+              className="flex items-center gap-4 sm:gap-6 flex-nowrap"
             >
-              <span className="text-sm font-medium text-primary uppercase tracking-widest">Follow me:</span>
+              <span className="text-sm font-medium text-primary uppercase tracking-widest whitespace-nowrap shrink-0">Follow me:</span>
 
-              <div className="w-fit">
+              <div className="w-fit shrink-0">
                 <FloatingDock
                   items={socialLinks}
                   desktopClassName="bg-transparent border-none shadow-none"
