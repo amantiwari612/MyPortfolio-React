@@ -29,7 +29,7 @@ Follow these steps to run the project locally:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/MyPortfolio-React.git
+https://github.com/amantiwari612/MyPortfolio-React.git
 ```
 
 ### 2. Navigate to the project directory
