@@ -22,7 +22,7 @@ import {
   IconBrandRedux,
   IconBrandVue,
 } from "@tabler/icons-react";
-import { Database, TestTube, Server } from "lucide-react";
+import { Database, TestTube, Server, Beaker, FlaskConical } from "lucide-react";
 
 import { StarsBackground } from "@/components/ui/stars-background";
 
@@ -53,7 +53,8 @@ export const allSkills = [
   { name: "Prisma", icon: <IconBrandPrisma className="w-12 h-12" /> },
 
   { name: "Jest", icon: <TestTube className="w-12 h-12" /> },
-  { name: "Cypress", icon: <IconBrandCypress className="w-12 h-12" /> },
+  { name: "Mocha", icon: <FlaskConical className="w-12 h-12" /> },
+  { name: "Chai", icon: <Beaker className="w-12 h-12" /> },
 
   { name: "Git", icon: <IconBrandGit className="w-12 h-12" /> },
   { name: "GitHub", icon: <IconBrandGithub className="w-12 h-12" /> },

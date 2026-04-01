@@ -7,35 +7,25 @@ import { Button } from "@/components/Button";
 
 const projectList = [
   {
-    title: "Cosmic Dashboard",
+    title: "VideoTube",
     description:
-      "A premium Next.js admin suite featuring futuristic data visualizations, glassmorphic UI components, and real-time space telemetry tracking.",
-    image: "/assets/projects/cosmic-dashboard.png",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
-    github: "#",
-    live: "#",
+      "VideoTube is a full-stack video streaming web application where users can upload, watch, and manage videos similar to a simplified video platform. The application provides secure authentication, video uploads, and a responsive frontend interface.",
+    image: "/assets/projects/VideoTube.jpg",
+    tags: ["React", "Node", "MongoDB", "Express", "Multer", "Redux", "JWT"],
+    github: "https://github.com/amantiwari612/VideoTube",
+    live: "https://video-tube-amantiwari612.vercel.app/",
     category: "Web App",
   },
   {
-    title: "Neon Chat",
+    title: "Expense Tracker",
     description:
-      "Real-time communication platform built for speed. Features floating glass message bubbles, end-to-end encryption, and custom neon themes.",
-    image: "/assets/projects/neon-chat.png",
-    tags: ["React", "Socket.io", "Node.js", "MongoDB"],
-    github: "#",
-    live: "#",
-    category: "Communication",
-  },
-  {
-    title: "Galaxy Manager",
-    description:
-      "Cross-platform desktop file explorer built with Electron. Visualize your local file system as a star cluster with blazing fast processing.",
-    image: "/assets/projects/electron-galaxy.png",
-    tags: ["Electron", "React", "Node.js", "Framer Motion"],
-    github: "#",
-    live: "#",
-    category: "Desktop",
-  },
+      "To Track the Daily expenses along with the categories which locate the expenses in it. This template should help get you started developing with Vue 3 in Vite.",
+    image: "/assets/projects/ExpenseTracker-Dashboard.png",
+    tags: ["Vue", "Vite", "Tailwind"],
+    github: "https://github.com/amantiwari612/Expense-Tracker",
+    live: "https://expense-tracker-amantiwari612.vercel.app/",
+    category: "Web App",
+  }
 ];
 
 // ✅ Move ProjectCard OUTSIDE
