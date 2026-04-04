@@ -1,9 +1,9 @@
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
+  { icon: Github, href: "https://github.com/amantiwari612", label: "GitHub" },
+  { icon: Linkedin, href: "https://linkedin.com/in/aman-tiwari-064a46240", label: "LinkedIn" },
+  { icon: Twitter, href: "#not-available", label: "Twitter" },
 ];
 
 const footerLinks = [

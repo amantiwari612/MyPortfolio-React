@@ -23,21 +23,21 @@ const socialLinks = [
     icon: (
       <Github className="h-full w-full text-neutral-500 dark:text-neutral-300" />
     ),
-    href: "#",
+    href: "https://github.com/amantiwari612",
   },
   {
     title: "LinkedIn",
     icon: (
       <Linkedin className="h-full w-full text-neutral-500 dark:text-neutral-300" />
     ),
-    href: "#",
+    href: "https://linkedin.com/in/aman-tiwari-064a46240",
   },
   {
     title: "Twitter",
     icon: (
       <Twitter className="h-full w-full text-neutral-500 dark:text-neutral-300" />
     ),
-    href: "#",
+    href: "#not-available",
   },
 ];
 
@@ -150,10 +150,12 @@ export const Hero = () => {
                   Contact Me <ArrowRight className="w-5 h-5" />
                 </Button>
               </a>
-              <AnimatedBorderButton>
-                <Download />
-                Download CV
-              </AnimatedBorderButton>
+              <a href="/assets/Resume.pdf" download="Aman_Tiwari_Resume.pdf">
+                <AnimatedBorderButton>
+                  <Download />
+                  Download CV
+                </AnimatedBorderButton>
+              </a>
             </motion.div>
 
             {/* Social Links */}
