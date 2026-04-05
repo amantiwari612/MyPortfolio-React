@@ -77,7 +77,7 @@ export const Skills = () => {
         <div className="text-center mb-20 text-white">
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="text-4xl md:text-5xl font-bold mb-4"
           >
@@ -89,8 +89,8 @@ export const Skills = () => {
 
           <motion.p
             initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
             className="text-white/70 text-lg font-serif italic"
           >
             Crafting scalable apps with modern technologies
@@ -103,8 +103,7 @@ export const Skills = () => {
             <motion.div
               key={skill.name}
               initial={{ opacity: 0, scale: 0.8, y: 20 }}
-              whileInView={{ opacity: 1, scale: 1, y: 0 }}
-              viewport={{ once: true }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{
                 delay: index * 0.01,
                 duration: 0.2,
